@@ -1,0 +1,90 @@
+name: Deploy to GitHub Pages
+
+# Builds the Vite application and publishes dist/ to GitHub Pages.
+#
+# One-time repository setup:
+#   Settings -> Pages -> Build and deployment -> Source: GitHub Actions
+#
+# Optional configuration (Settings -> Secrets and variables -> Actions):
+#   Secret    VITE_CESIUM_ION_TOKEN      Cesium ion token (World Terrain / OSM Buildings)
+#   Variable  VITE_GOOGLE_MAPS_API_KEY   Google Photorealistic 3D Tiles key
+#   Variable  VITE_AI_PROXY_URL          HTTPS endpoint of your optional AI proxy
+#   Variable  VITE_BASE_PATH             Override the deployment base path
+#
+# Every VITE_* value is inlined into the public browser bundle at build time.
+# Restrict map keys by HTTP referrer and by API before adding them here.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Least privilege: read the repository, publish a Pages artifact, and mint the
+# OIDC token used by the official Pages deployment action.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow one concurrent deployment, but never cancel an in-progress publish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Lint, build and upload
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js LTS
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build
+        env:
+          # Project pages are served from https://<user>.github.io/<repo>/.
+          # The default follows the repository name, so renaming the repo does
+          # not silently break every asset URL. Override with the VITE_BASE_PATH
+          # repository variable for a user site (/) or a custom domain.
+          VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || format('/{0}/', github.event.repository.name) }}
+          VITE_CESIUM_ION_TOKEN: ${{ secrets.VITE_CESIUM_ION_TOKEN }}
+          VITE_GOOGLE_MAPS_API_KEY: ${{ vars.VITE_GOOGLE_MAPS_API_KEY }}
+          VITE_AI_PROXY_URL: ${{ vars.VITE_AI_PROXY_URL }}
+
+      # Fails before upload if Cesium assets, image paths, the base path or
+      # credential hygiene are wrong. See scripts/verify-dist.mjs.
+      - name: Verify production bundle
+        run: npm run verify:dist
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

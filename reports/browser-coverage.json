@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-06T11:03:53.279Z",
+  "activeProvider": "IMAGERY ONLY | LIMITED",
+  "googleKeyConfigured": false,
+  "googleCoverage": "NOT VERIFIED — NO API KEY CONFIGURED. OSM BUILDINGS ARE NOT PHOTOGRAMMETRIC.",
+  "screenshotNote": "Screenshots show the active provider only. They do not establish Google photogrammetric coverage.",
+  "captures": [
+    {
+      "file": "city-aerial",
+      "index": 0,
+      "label": "City aerial / Xiangjiang River",
+      "place": "01 | Xiangjiang River | 湘江 · Xiāngjiāng",
+      "provider": "IMAGERY ONLY | LIMITED",
+      "height": "1.73 km",
+      "tiles": "0",
+      "failedTiles": "0",
+      "canvas": true,
+      "screenshot": "coverage-screenshots/city-aerial.png"
+    },
+    {
+      "file": "orange-isle",
+      "index": 1,
+      "label": "Orange Isle",
+      "place": "02 | Orange Isle | 橘子洲 · Júzi Zhōu",
+      "provider": "IMAGERY ONLY | LIMITED",
+      "height": "0.90 km",
+      "tiles": "0",
+      "failedTiles": "0",
+      "canvas": true,
+      "screenshot": "coverage-screenshots/orange-isle.png"
+    },
+    {
+      "file": "yuelu-mountain",
+      "index": 2,
+      "label": "Yuelu Mountain",
+      "place": "03 | Yuelu Mountain | 岳麓山 · Yuèlù Shān",
+      "provider": "IMAGERY ONLY | LIMITED",
+      "height": "1.28 km",
+      "tiles": "0",
+      "failedTiles": "0",
+      "canvas": true,
+      "screenshot": "coverage-screenshots/yuelu-mountain.png"
+    },
+    {
+      "file": "downtown",
+      "index": 6,
+      "label": "Downtown Changsha / Wuyi Square",
+      "place": "07 | Wuyi Square | 五一广场 · Wǔyī Guǎngchǎng",
+      "provider": "IMAGERY ONLY | LIMITED",
+      "height": "0.62 km",
+      "tiles": "0",
+      "failedTiles": "0",
+      "canvas": true,
+      "screenshot": "coverage-screenshots/downtown.png"
+    },
+    {
+      "file": "closeup-buildings",
+      "index": 7,
+      "label": "Close-up Changsha IFS buildings",
+      "place": "08 | Changsha IFS | 长沙国金中心 · Chángshā Guójīn Zhōngxīn",
+      "provider": "IMAGERY ONLY | LIMITED",
+      "height": "0.34 km",
+      "tiles": "0",
+      "failedTiles": "0",
+      "canvas": true,
+      "screenshot": "coverage-screenshots/closeup-buildings.png"
+    }
+  ],
+  "consoleErrors": [],
+  "consoleErrorCount": 0
+}

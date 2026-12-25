@@ -1,0 +1,186 @@
+// THE SOUL OF HUNAN — cultural elements, terminology and honest image notes.
+import { imageFor } from './images.js'
+import { LAST_VERIFIED } from './sources.js'
+
+export const CULTURE_ITEMS = [
+  {
+    id: 'huxiang',
+    name: 'Huxiang Culture',
+    chinese: '湖湘文化',
+    pinyin: 'Húxiāng Wénhuà',
+    tag: 'Identity',
+    summary: 'A regional intellectual tradition built on practical scholarship, moral seriousness and local pride.',
+    detail:
+      'Huxiang means the land of the Xiang River and Dongting Lake. The term describes a cultural tradition that joins classical learning, political engagement and a strong sense of place. Yuelu Academy is its most visible institutional expression; the city motto “care about the world, dare to be pioneers” is a modern shorthand for the same attitude.',
+    terms: [
+      ['经世致用', 'jīngshì zhìyòng', 'Learning that is useful for governing and practical life'],
+      ['心忧天下', 'xīn yōu tiānxià', 'To care about the fate of the world'],
+    ],
+    image: imageFor('yuelu-academy'),
+    imageNote: 'Yuelu Academy, the institutional centre of the Huxiang scholarly tradition.',
+    sources: ['yuelu-academy', 'hunan-culture', 'wikipedia-yuelu'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'flower-drum',
+    name: 'Hunan Flower-Drum Opera',
+    chinese: '湖南花鼓戏',
+    pinyin: 'Húnán Huāgǔ Xì',
+    tag: 'Performing arts',
+    summary: 'A lively regional opera tradition known for folk stories, comic timing and local speech.',
+    detail:
+      'Flower-drum opera developed from folk song and dance traditions in Hunan. It is performed in local dialect, with a small ensemble, bright costumes and stories drawn from village and family life. Compared with the courtly conventions of Peking opera, it is direct, comic and close to everyday speech.',
+    terms: [
+      ['花鼓戏', 'huāgǔ xì', 'Flower-drum opera'],
+      ['唱腔', 'chàngqiāng', 'Vocal style / aria'],
+    ],
+    image: imageFor('culture-opera'),
+    imageNote: 'A Chinese opera performer in costume. The photograph is representative of Chinese regional opera, not verified as Hunan flower-drum opera.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'xiang-opera',
+    name: 'Xiang Opera',
+    chinese: '湘剧',
+    pinyin: 'Xiāng Jù',
+    tag: 'Performing arts',
+    summary: 'Changsha’s older, more formal opera tradition, with a history of several centuries.',
+    detail:
+      'Xiang opera is a regional opera form associated with the Changsha area. It draws on older theatrical traditions and is performed with a more formal staging and musical language than flower-drum opera. Repertoires include historical drama, romance and martial stories.',
+    terms: [
+      ['湘剧', 'xiāng jù', 'Xiang opera'],
+      ['高腔', 'gāoqiāng', 'High-pitched vocal style'],
+    ],
+    image: imageFor('culture-opera-stage'),
+    imageNote: 'A Chinese opera performance. The photograph is representative, not verified as Xiang opera.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'xiang-embroidery',
+    name: 'Xiang Embroidery',
+    chinese: '湘绣',
+    pinyin: 'Xiāng Xiù',
+    tag: 'Craft',
+    summary: 'One of China’s four great embroidery traditions, known for realistic animals and layered colour.',
+    detail:
+      'Xiang embroidery developed in Hunan and is counted among the four major Chinese embroidery traditions. It is known for pictorial realism, especially tigers and other animals, and for the use of many colour gradations to create shading. The craft combines fine silk thread with painting-like composition.',
+    terms: [
+      ['湘绣', 'xiāng xiù', 'Hunan embroidery'],
+      ['双面绣', 'shuāngmiàn xiù', 'Double-sided embroidery'],
+    ],
+    image: imageFor('culture-embroidery'),
+    imageNote: 'Chinese dragon embroidery. The photograph is representative of Chinese embroidery, not verified as a Xiang embroidery piece.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'handicrafts',
+    name: 'Traditional Handicrafts',
+    chinese: '传统手工艺',
+    pinyin: 'Chuántǒng Shǒugōngyì',
+    tag: 'Craft',
+    summary: 'Bamboo, paper, clay, knots and metalwork in the city’s markets and workshops.',
+    detail:
+      'Changsha’s craft traditions include bamboo weaving, paper cutting, clay figurines, Chinese knots and metalwork. Many are now sold as souvenirs, but the techniques remain part of local material culture. The best place to see them is in old-city shops and cultural fairs rather than in a single museum.',
+    terms: [
+      ['中国结', 'zhōngguó jié', 'Chinese knot'],
+      ['剪纸', 'jiǎnzhǐ', 'Paper cutting'],
+    ],
+    image: imageFor('culture-knot'),
+    imageNote: 'A Chinese knot ornament, a representative traditional handicraft.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'dialect',
+    name: 'Changsha Speech',
+    chinese: '长沙话',
+    pinyin: 'Chángshā Huà',
+    tag: 'Language',
+    summary: 'A Xiang Chinese variety with a distinct sound and a strong local identity.',
+    detail:
+      'People in central Changsha traditionally speak Changshanese, a variety of Xiang Chinese. Mandarin is widely used in education and media, and most residents move between the two. The dialect is audible in markets, opera and local comedy, and it carries much of the city’s humour.',
+    terms: [
+      ['长沙话', 'chángshā huà', 'Changsha speech'],
+      ['湘语', 'xiāng yǔ', 'Xiang Chinese'],
+    ],
+    image: imageFor('culture-lanterns'),
+    imageNote: 'A historic lane in China, used as atmosphere for everyday city life rather than as a dialect illustration.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'markets',
+    name: 'Traditional Markets',
+    chinese: '传统市场',
+    pinyin: 'Chuántǒng Shìchǎng',
+    tag: 'Everyday life',
+    summary: 'Wet markets, snack streets and morning queues as the city’s social infrastructure.',
+    detail:
+      'Changsha’s food culture is built on markets: wet markets for vegetables and preserved foods, snack streets for prepared food, and small shops for rice noodles and tea. These are not staged heritage sites; they are where the city shops, argues, gossips and eats.',
+    terms: [
+      ['菜市场', 'cài shìchǎng', 'Wet market'],
+      ['小吃街', 'xiǎochī jiē', 'Snack street'],
+    ],
+    image: imageFor('food-laba-beans'),
+    imageNote: 'Preserved vegetables in jars, representative of market produce.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'temple-fairs',
+    name: 'Temple Fairs',
+    chinese: '庙会',
+    pinyin: 'Miàohuì',
+    tag: 'Festival',
+    summary: 'Festival markets around temples, with food, opera and incense.',
+    detail:
+      'Temple fairs combine religious observance with commerce and performance. In Changsha they are associated with temples such as Kaifu Temple and with festival dates in the lunar calendar. Food stalls, opera snippets and incense create a dense, noisy public event.',
+    terms: [
+      ['庙会', 'miàohuì', 'Temple fair'],
+      ['香火', 'xiānghuǒ', 'Incense and devotional activity'],
+    ],
+    image: imageFor('changsha-heritage'),
+    imageNote: 'Historic temple architecture in Changsha, used as context for temple fairs.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'customs',
+    name: 'Local Customs',
+    chinese: '地方习俗',
+    pinyin: 'Dìfāng Xísú',
+    tag: 'Everyday life',
+    summary: 'Late nights, tea, mahjong, river walks and a very public food culture.',
+    detail:
+      'Changsha’s customs are less about formal ceremonies than about rhythm: late dinners, outdoor eating, tea shops, mahjong, river walks and a readiness to argue loudly and kindly. Festivals such as Spring Festival and Mid-Autumn are observed with family meals and specific foods, but everyday sociability is the stronger local signature.',
+    terms: [
+      ['夜生活', 'yèshēnghuó', 'Nightlife'],
+      ['喝茶', 'hē chá', 'Drinking tea'],
+    ],
+    image: imageFor('culture-tea'),
+    imageNote: 'A traditional Chinese tea room, representative of tea culture.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+  {
+    id: 'architecture',
+    name: 'Traditional Architecture',
+    chinese: '传统建筑',
+    pinyin: 'Chuántǒng Jiànzhù',
+    tag: 'Built environment',
+    summary: 'Timber frames, grey tiles, courtyards and narrow shopfronts.',
+    detail:
+      'Historic Changsha used timber-framed buildings with grey tiled roofs, courtyard plans and narrow street frontages. Much of the old city was destroyed in 1938, so what survives is fragmentary and often reconstructed. The value is in the urban pattern — lanes, courtyards and shopfront rhythm — as much as in individual buildings.',
+    terms: [
+      ['天井', 'tiānjǐng', 'Courtyard / light well'],
+      ['马头墙', 'mǎtóu qiáng', 'Stepped gable wall'],
+    ],
+    image: imageFor('taiping-street'),
+    imageNote: 'Taiping Street, a restored historic commercial lane.',
+    sources: ['hunan-culture', 'wikipedia-changsha'],
+    lastVerified: LAST_VERIFIED,
+  },
+]

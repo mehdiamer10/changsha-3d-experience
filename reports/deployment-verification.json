@@ -1,0 +1,291 @@
+{
+  "generatedAt": "2026-12-25T02:45:06.523Z",
+  "appUrl": "http://localhost:4173/changsha-3d-experience",
+  "viewport": "1920x1080",
+  "results": {
+    "app mounts at deployed base path": {
+      "passed": true,
+      "detail": "http://localhost:4173/changsha-3d-experience"
+    },
+    "all <img> elements decoded": {
+      "passed": true,
+      "detail": "47/47 loaded; broken: "
+    },
+    "every atlas destination page opens": {
+      "passed": true,
+      "detail": "21 cards (21 places); failures: []"
+    },
+    "atlas exposes 21 destinations": {
+      "passed": true,
+      "detail": "found 21 destination cards"
+    },
+    "closing a destination clears the hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "deep link #place/hunan-museum works on refresh": {
+      "passed": true,
+      "detail": "{\"hash\":\"#place/hunan-museum\",\"open\":true,\"title\":\"CHANGSHA · DESTINATION 07 / 21\"}"
+    },
+    "all Experience Lab tabs render content": {
+      "passed": true,
+      "detail": "7 tabs; empty: none"
+    },
+    "presentation mode opens full viewport": {
+      "passed": true,
+      "detail": "{\"open\":true,\"width\":1920,\"height\":1080,\"zIndex\":\"10000\",\"progress\":\"01 / 15\"}"
+    },
+    "keyboard advances presentation scenes": {
+      "passed": true,
+      "detail": "01 / 15 -> 04 / 15"
+    },
+    "Escape closes presentation mode": {
+      "passed": true,
+      "detail": ""
+    },
+    "Cesium viewer boots with deployed assets": {
+      "passed": true,
+      "detail": "{\"canvas\":true,\"canvasSize\":[1590,924],\"provider\":\"IMAGERY ONLYLIMITED\",\"status\":\"Drag to orbit · scroll to tilt/zoom · click a marker · imagery · warning\"}"
+    },
+    "Cesium static assets requested from the subpath": {
+      "passed": true,
+      "detail": "40 requests under /cesium/"
+    },
+    "no HTTP errors": {
+      "passed": true,
+      "detail": "[]"
+    },
+    "no HTML served in place of an asset": {
+      "passed": true,
+      "detail": "[]"
+    },
+    "no uncaught exceptions": {
+      "passed": true,
+      "detail": ""
+    },
+    "no console errors": {
+      "passed": true,
+      "detail": ""
+    }
+  },
+  "images": {
+    "total": 47,
+    "broken": [],
+    "loaded": 47
+  },
+  "destinations": [
+    {
+      "open": true,
+      "name": "Xiangjiang River",
+      "hash": "#place/xiangjiang-river",
+      "imageOk": true,
+      "textLength": 2710
+    },
+    {
+      "open": true,
+      "name": "Orange Isle",
+      "hash": "#place/orange-isle",
+      "imageOk": true,
+      "textLength": 2512
+    },
+    {
+      "open": true,
+      "name": "Yuelu Mountain",
+      "hash": "#place/yuelu-mountain",
+      "imageOk": true,
+      "textLength": 2515
+    },
+    {
+      "open": true,
+      "name": "Aiwan Pavilion",
+      "hash": "#place/aiwan-pavilion",
+      "imageOk": true,
+      "textLength": 2582
+    },
+    {
+      "open": true,
+      "name": "Meixi Lake",
+      "hash": "#place/meixi-lake",
+      "imageOk": true,
+      "textLength": 2467
+    },
+    {
+      "open": true,
+      "name": "Yuelu Academy",
+      "hash": "#place/yuelu-academy",
+      "imageOk": true,
+      "textLength": 2530
+    },
+    {
+      "open": true,
+      "name": "Hunan Museum",
+      "hash": "#place/hunan-museum",
+      "imageOk": true,
+      "textLength": 2616
+    },
+    {
+      "open": true,
+      "name": "Mawangdui Han Tombs",
+      "hash": "#place/mawangdui",
+      "imageOk": true,
+      "textLength": 2887
+    },
+    {
+      "open": true,
+      "name": "Tianxin Pavilion",
+      "hash": "#place/tianxin-pavilion",
+      "imageOk": true,
+      "textLength": 2565
+    },
+    {
+      "open": true,
+      "name": "Ancient Changsha City Walls",
+      "hash": "#place/ancient-city-walls",
+      "imageOk": true,
+      "textLength": 2531
+    },
+    {
+      "open": true,
+      "name": "Jia Yi’s Former Residence",
+      "hash": "#place/jia-yi-residence",
+      "imageOk": true,
+      "textLength": 2633
+    },
+    {
+      "open": true,
+      "name": "Kaifu Temple",
+      "hash": "#place/kaifu-temple",
+      "imageOk": true,
+      "textLength": 2446
+    },
+    {
+      "open": true,
+      "name": "Taiping Street",
+      "hash": "#place/taiping-street",
+      "imageOk": true,
+      "textLength": 2447
+    },
+    {
+      "open": true,
+      "name": "Pozi Street",
+      "hash": "#place/pozi-street",
+      "imageOk": true,
+      "textLength": 2389
+    },
+    {
+      "open": true,
+      "name": "Fire God Palace",
+      "hash": "#place/fire-god-palace",
+      "imageOk": true,
+      "textLength": 2470
+    },
+    {
+      "open": true,
+      "name": "Huangxing Road Pedestrian Street",
+      "hash": "#place/huangxing-road",
+      "imageOk": true,
+      "textLength": 2337
+    },
+    {
+      "open": true,
+      "name": "Wuyi Square",
+      "hash": "#place/wuyi-square",
+      "imageOk": true,
+      "textLength": 2303
+    },
+    {
+      "open": true,
+      "name": "Changsha IFS",
+      "hash": "#place/changsha-ifs",
+      "imageOk": true,
+      "textLength": 2281
+    },
+    {
+      "open": true,
+      "name": "Hunan University",
+      "hash": "#place/hunan-university",
+      "imageOk": true,
+      "textLength": 2557
+    },
+    {
+      "open": true,
+      "name": "Central South University",
+      "hash": "#place/central-south-university",
+      "imageOk": true,
+      "textLength": 2530
+    },
+    {
+      "open": true,
+      "name": "Yuelu Academy · The Living Classroom",
+      "hash": "#place/yuelu-academy-learning",
+      "imageOk": true,
+      "textLength": 2487
+    }
+  ],
+  "experienceTabs": [
+    {
+      "tab": "360° Tours360°",
+      "active": "360° Tours360°",
+      "hasContent": true,
+      "height": 708
+    },
+    {
+      "tab": "SoundscapeSound",
+      "active": "SoundscapeSound",
+      "hasContent": true,
+      "height": 540
+    },
+    {
+      "tab": "Virtual MuseumMuseum",
+      "active": "Virtual MuseumMuseum",
+      "hasContent": true,
+      "height": 697
+    },
+    {
+      "tab": "CookingCook",
+      "active": "CookingCook",
+      "hasContent": true,
+      "height": 1136
+    },
+    {
+      "tab": "You Are the DirectorDirector",
+      "active": "You Are the DirectorDirector",
+      "hasContent": true,
+      "height": 670
+    },
+    {
+      "tab": "Speak Like a LocalLocal",
+      "active": "Speak Like a LocalLocal",
+      "hasContent": true,
+      "height": 553
+    },
+    {
+      "tab": "A Day in 90 Seconds90 sec",
+      "active": "A Day in 90 Seconds90 sec",
+      "hasContent": true,
+      "height": 769
+    }
+  ],
+  "presentation": {
+    "open": true,
+    "width": 1920,
+    "height": 1080,
+    "zIndex": "10000",
+    "progress": "01 / 15"
+  },
+  "cesium": {
+    "canvas": true,
+    "canvasSize": [
+      1590,
+      924
+    ],
+    "provider": "IMAGERY ONLYLIMITED",
+    "status": "Drag to orbit · scroll to tilt/zoom · click a marker · imagery · warning"
+  },
+  "cesiumRequests": 40,
+  "failedRequests": [],
+  "htmlForAsset": [],
+  "exceptions": [],
+  "consoleErrors": [],
+  "passed": true
+}
